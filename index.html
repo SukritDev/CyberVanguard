@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en" data-accent="cobalt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CyberVanguard — Real-Time Threat Detection</title>
+    <meta name="description" content="Real-time omni-channel phishing, scam, QR, and URL threat detection with live DNS, TLS, RDAP, Google Search threat intelligence, multilingual explainable reports, and interactive cyber hygiene training." />
+    <meta property="og:title" content="CyberVanguard — Real-Time Threat Detection" />
+    <meta property="og:description" content="Real-time omni-channel phishing, scam, QR, and URL threat detection powered by live network telemetry and grounded threat intelligence." />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Noto+Sans+Arabic:wght@400;500;600;700&family=Noto+Sans+Bengali:wght@400;500;600;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Sans+Gurmukhi:wght@400;500;600;700&family=Noto+Sans+Kannada:wght@400;500;600;700&family=Noto+Sans+Malayalam:wght@400;500;600;700&family=Noto+Sans+Meetei+Mayek:wght@400;500;600;700&family=Noto+Sans+Ol+Chiki:wght@400;500;600;700&family=Noto+Sans+Oriya:wght@400;500;600;700&family=Noto+Sans+Tamil:wght@400;500;600;700&family=Noto+Sans+Telugu:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      (function () {
+        try {
+          var mode = localStorage.getItem('cybervanguard_mode_v1');
+          var theme = localStorage.getItem('cybervanguard_accent_v1');
+          var validThemes = { cobalt: 1, teal: 1, indigo: 1, emerald: 1, slate: 1 };
+          var root = document.documentElement;
+          if (mode === 'dark') {
+            root.classList.add('dark');
+            root.style.colorScheme = 'dark';
+          } else {
+            root.classList.remove('dark');
+            root.style.colorScheme = 'light';
+          }
+          root.setAttribute('data-accent', validThemes[theme] ? theme : 'cobalt');
+        } catch (e) {
+          document.documentElement.setAttribute('data-accent', 'cobalt');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-[#F8FAFC] text-[#334155] dark:bg-[#070B14] dark:text-[#CBD5E1] antialiased transition-colors duration-200">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

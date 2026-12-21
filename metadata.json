@@ -1,0 +1,6 @@
+{
+  "name": "CyberVanguard",
+  "description": "Real-time omni-channel phishing, scam, QR, and URL threat detection with live DNS, TLS, RDAP, Google Search threat intelligence, multilingual explainable reports, and interactive cyber hygiene training.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
